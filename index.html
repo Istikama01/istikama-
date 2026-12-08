@@ -266,7 +266,15 @@ $('#soundToggle').checked=soundOn;$('#soundToggle').onchange=e=>{soundOn=e.targe
 $('#notifyToggle').checked=notificationsOn;$('#notifyToggle').onchange=e=>{if(e.target.checked)enableNotifications();else{notificationsOn=false;localStorage.setItem('istika_notify','false')}};
 // Firebase Authentication: email/password + Google. Web config values are public identifiers.
 // Firebase web app configuration (public client identifiers; never place service-account secrets here).
-const FIREBASE_CONFIG={apiKey:'',authDomain:'',projectId:'',appId:''};
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAglHcjuIHuyxkGPTPAYMpshCVJIP7pCSM",
+  authDomain: "istikama-9eeb7.firebaseapp.com",
+  projectId: "istikama-9eeb7",
+  storageBucket: "istikama-9eeb7.firebasestorage.app",
+  messagingSenderId: "563473811958",
+  appId: "1:563473811958:web:2ca1684cbf0cd284c3dfd7",
+  measurementId: "G-T8098XED5V"}
 let auth=null;
 const authStatus=$('#authStatus');
 function authMessage(message){authStatus.textContent=message;}
